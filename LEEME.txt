@@ -1,0 +1,28 @@
+LILA · la carpeta de tu sitio
+=============================
+
+Esta carpeta es el «repositorio»: los planos completos de tu sitio.
+No hace falta abrirla para usar el sitio en internet. Sirve para:
+
+  1. Tenerlo como respaldo (copiala a tu Drive o a un pendrive).
+  2. Abrir el sitio en tu computadora, sin internet:
+       · Windows: doble clic en «Abrir Lila (Windows).bat»
+       · Mac:     doble clic en «Abrir Lila (Mac).command»
+     La primera vez te va a pedir instalar Node.js (gratis, se hace una sola vez).
+     La llave del Atelier en tu computadora es PIZARNIK hasta que la cambies
+     desde Atelier → Perfil → Llaves de acceso.
+  3. Pedirle a alguien que sepa de desarrollo web que lo modifique o lo mude
+     a tu propia cuenta: que empiece por README.md y MUDANZA.md.
+
+Todo está explicado con detalle y con imágenes en «Guía de tu sitio» (HTML o PDF),
+que viene junto con esta carpeta. Capítulos IX y X.
+
+Qué hay acá adentro:
+  public/      lo que ves en pantalla (páginas, estilos, el Atelier, las bóvedas)
+  server.mjs   el encargado: guarda tu obra, la entrega y cuida la puerta
+  api/         la conexión con Vercel, el servicio que lo publica en internet
+  seed/        el contenido de ejemplo (fotos y poemas inventados)
+  scripts/     herramientas: pruebas automáticas y capturas
+  tests/       controles de calidad
+  docs/        notas de diseño y del modelo de datos
+  LICENSE      el permiso de uso: podés usar, modificar y compartir este código

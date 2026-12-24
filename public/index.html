@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lila — Poesía · Fotografía · Materia</title>
+  <meta name="description" content="Obra fotográfica y escritos de Lila.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161412'/%3E%3Ctext x='16' y='24' font-family='Didot,serif' font-style='italic' font-size='22' fill='%23F2EDE4' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/vault.css">
+  <script>
+    try { const t = localStorage.getItem('lila-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="notice" id="notice" hidden></div>
+  <header class="masthead">
+    <a class="wordmark" href="#/" aria-label="Inicio">L<span>i</span>la</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#/obra" data-nav="obra"><i>I.</i> Obra</a>
+      <a href="#/escritos" data-nav="escritos"><i>II.</i> Escritos</a>
+      <a href="#/sobre" data-nav="sobre"><i>III.</i> Sobre</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Cambiar entre día y noche">
+      <span class="theme-day">Día</span><span class="sep">/</span><span class="theme-night">Noche</span>
+    </button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="colophon">
+    <div class="flores f-pie" data-flores data-seed="21" data-h="170" data-count="170"></div>
+    <div class="palette" aria-hidden="true">
+      <span style="--c:var(--cobalto)"></span><span style="--c:var(--rosa)"></span><span style="--c:var(--cempasuchil)"></span><span style="--c:var(--jade)"></span><span style="--c:var(--granada)"></span><span style="--c:var(--lila)"></span><span style="--c:var(--tinta)"></span>
+    </div>
+    <div class="colophon-grid">
+      <p class="mark">Lila</p>
+      <p>Colofón. Compuesto en Bodoni Moda, EB Garamond y Jost. Las obras se identifican con su número de catálogo razonado.</p>
+      <p class="small"><a href="#/atelier">Atelier</a> · <a href="/guia" target="_blank" rel="noopener">Guía</a> · <span id="year"></span></p>
+    </div>
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-label="Obra ampliada"></dialog>
+  <script type="module" src="/flores.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "lila",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ecosistema de Lila: portfolio fotográfico, escritos y atelier CRUD. Una sola dependencia, sólo en producción (@vercel/blob).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "seed:photos": "python scripts/gen_photos.py",
+    "reset": "node scripts/reset.mjs",
+    "shots": "node scripts/shots.mjs",
+    "qa:mobile": "node scripts/mobile-qa.mjs",
+    "qa:vault": "node scripts/vault-shots.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.8.1"
+  }
+}

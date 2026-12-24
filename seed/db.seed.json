@@ -1,0 +1,121 @@
+{
+  "profile": {
+    "name": "Lila",
+    "tagline": "Poesía · Fotografía · Materia",
+    "statement": "Trabajo con lo que queda: la sal después del agua, la luz después del cuarto, la palabra después del grito.\n\nFotografía, pintura y poesía no son para mí tres oficios sino un mismo cuaderno escrito en tres alfabetos. Fotografío como quien escribe a mano, despacio y con tachaduras; escribo como quien revela, en la oscuridad, esperando que algo aparezca en el papel.\n\nMi obra se pregunta qué hace una lengua heredada cuando le toca nombrar una vida que no estaba en el diccionario.",
+    "epigraph": "Heredé una lengua de cisnes\ny la devolví con barro en las alas.",
+    "epigraphAuthor": "Lila, «Arte poética»",
+    "location": "Buenos Aires",
+    "email": "taller@lila.example",
+    "instagram": "",
+    "notice": "Contenido sintético de demostración: textos, imágenes y datos de catálogo generados para probar el sistema."
+  },
+  "series": [
+    {
+      "id": "s-espejos", "slug": "casa-de-los-espejos", "title": "Casa de los espejos", "year": 2025,
+      "statement": "Una casa en la que cada espejo devuelve a otra persona. Fotografías hechas de noche, con la única luz de lo que se refleja.",
+      "cover": "p-espejo", "accent": "lila", "order": 1, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "s-cempasuchil", "slug": "cempasuchil", "title": "Cempasúchil", "year": 2025,
+      "statement": "Flores para que los muertos encuentren el camino. Esta serie pregunta qué flor se pone para que vuelvan los vivos.",
+      "cover": "p-ofrenda", "accent": "cempasuchil", "order": 2, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "s-sal", "slug": "lo-que-dice-la-sal", "title": "Lo que dice la sal", "year": 2026,
+      "statement": "Toda lágrima es un mar que no tuvo tiempo. Paisajes blancos, casi borrados: el mapa de lo que fue agua.",
+      "cover": "p-sal", "accent": "cobalto", "order": 3, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    }
+  ],
+  "photos": [
+    { "id": "p-espejo", "catalog": "LL-F-2025-001", "title": "Espejo con luna", "series": "s-espejos", "year": 2025, "src": "/media/espejo-con-luna.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "La luna no estaba en el cielo: estaba adentro del espejo, esperando.", "alt": "Espejo de marco arqueado en un cuarto azul oscuro; en su centro brilla una luz blanca y difusa, como una luna.", "order": 1, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-habitacion", "catalog": "LL-F-2025-002", "title": "Habitación azul", "series": "s-espejos", "year": 2025, "src": "/media/habitacion-azul.jpg", "width": 1500, "height": 1000, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "90 × 60 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Una ventana es un espejo que se rindió.", "alt": "Pared azul cobalto con una ventana blanca; la luz cae en diagonal sobre un piso ocre.", "order": 2, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-doble", "catalog": "LL-F-2025-003", "title": "Doble", "series": "s-espejos", "year": 2025, "src": "/media/doble.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Una de las dos se va. Todavía no sé cuál.", "alt": "Dos siluetas desenfocadas, una oscura y otra más tenue, de pie contra un fondo lila.", "order": 3, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-lila", "catalog": "LL-F-2025-004", "title": "Lila a las 19:40", "series": "s-espejos", "year": 2025, "src": "/media/lila-a-las-19-40.jpg", "width": 1500, "height": 1000, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "90 × 60 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "La hora exacta en que el azul empieza a dudar de sí mismo.", "alt": "Horizonte al anochecer: franja lila entre un cielo índigo y la tierra negra, con una sola luz encendida.", "order": 4, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-ofrenda", "catalog": "LL-F-2025-005", "title": "Ofrenda", "series": "s-cempasuchil", "year": 2025, "src": "/media/ofrenda.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Tres velas, cuarenta flores, ninguna fotografía del ausente.", "alt": "Flores de cempasúchil desenfocadas sobre fondo oscuro, bajo tres pequeñas llamas de vela.", "order": 1, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-rosa", "catalog": "LL-F-2025-006", "title": "Rosa mexicano", "series": "s-cempasuchil", "year": 2025, "src": "/media/rosa-mexicano.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "La sombra de un árbol que no está en la foto.", "alt": "Pared rosa mexicano atravesada por sombras de hojas.", "order": 2, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-granada", "catalog": "LL-F-2025-007", "title": "Corazón de granada", "series": "s-cempasuchil", "year": 2025, "src": "/media/corazon-de-granada.jpg", "width": 1500, "height": 1000, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "90 × 60 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Abrir una granada es contar a todos los que caben adentro.", "alt": "Constelación de semillas rojas brillantes sobre un fondo granate oscuro.", "order": 3, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-jardin", "catalog": "LL-F-2025-008", "title": "Jardín de la Casa Azul", "series": "s-cempasuchil", "year": 2025, "src": "/media/jardin-de-la-casa-azul.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Homenaje. El verde también es una forma de duelo.", "alt": "Follaje verde jade desenfocado contra una pared azul cobalto, con un sol amarillo velado arriba a la derecha.", "order": 4, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-sal", "catalog": "LL-F-2026-001", "title": "Sal", "series": "s-sal", "year": 2026, "src": "/media/sal.jpg", "width": 1500, "height": 1000, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "90 × 60 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "El mar, cuando se va, deja una carta sin palabras.", "alt": "Paisaje casi blanco: cielo hueso y un mar gris pálido separados por una línea de horizonte.", "order": 1, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-marea", "catalog": "LL-F-2026-002", "title": "Marea baja", "series": "s-sal", "year": 2026, "src": "/media/marea-baja.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Renglones que el agua escribió y dejó sin firmar.", "alt": "Superficie de agua gris azulada con líneas horizontales finas, como renglones.", "order": 2, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-mano", "catalog": "LL-F-2026-003", "title": "Mano", "series": "s-sal", "year": 2026, "src": "/media/mano.jpg", "width": 1200, "height": 1500, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "60 × 75 cm", "edition": "Edición de 5 + 2 P. A.", "caption": "Lo único que no supe fotografiar fue la despedida.", "alt": "Silueta difusa de una mano abierta, color piel, sobre fondo hueso.", "order": 3, "status": "published", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" },
+    { "id": "p-ultima", "catalog": "LL-F-2026-004", "title": "Última luz", "series": "s-sal", "year": 2026, "src": "/media/ultima-luz.jpg", "width": 1500, "height": 1000, "technique": "Impresión de pigmentos minerales sobre papel de algodón", "dimensions": "90 × 60 cm", "edition": "Edición de 3 + 1 P. A.", "caption": "Lo que entra por la rendija también es una casa.", "alt": "Una franja diagonal de luz cálida atraviesa un cuarto completamente oscuro.", "order": 4, "status": "draft", "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z" }
+  ],
+  "writings": [
+    {
+      "id": "w-ars", "slug": "arte-poetica", "title": "Arte poética", "kind": "poema", "date": "2026-09-28", "catalog": "LL-E-2026-001",
+      "epigraph": "Yo soy aquel que ayer no más decía…", "epigraphAuthor": "Rubén Darío",
+      "body": "Heredé una lengua de cisnes\ny la devolví con barro en las alas.\n\nNo por desdén:\npara que pudiera volar\ntambién sobre esta tierra,\n\nla de las madres que no escribían\ny sin embargo\nsabían el nombre exacto\nde cada herida.",
+      "excerpt": "Heredé una lengua de cisnes / y la devolví con barro en las alas.",
+      "tags": ["lengua", "herencia"], "accent": "cobalto", "featured": true, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-cempasuchil", "slug": "cempasuchil", "title": "Cempasúchil", "kind": "poema", "date": "2026-09-14", "catalog": "LL-E-2026-002",
+      "body": "Pongo flores amarillas\npara que los muertos encuentren el camino.\n\nNadie me dijo\nqué flor se pone\npara que vuelvan los vivos.",
+      "excerpt": "Nadie me dijo / qué flor se pone / para que vuelvan los vivos.",
+      "tags": ["duelo", "flores"], "accent": "cempasuchil", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-lila", "slug": "leccion-de-lila", "title": "Lección de lila", "kind": "poema", "date": "2026-08-30", "catalog": "LL-E-2026-003",
+      "body": "El lila no es un color:\nes la hora exacta\nen que el azul\nempieza a dudar de sí mismo.\n\nAprendí mi nombre\nen esa duda.",
+      "excerpt": "El lila no es un color: / es la hora exacta / en que el azul / empieza a dudar de sí mismo.",
+      "tags": ["nombre", "color"], "accent": "lila", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-columna", "slug": "retrato-con-columna-rota", "title": "Retrato con columna rota", "kind": "poema", "date": "2026-08-11", "catalog": "LL-E-2026-004",
+      "epigraph": "Pies, ¿para qué los quiero si tengo alas para volar?", "epigraphAuthor": "Frida Kahlo",
+      "body": "Me sostengo como se sostiene una casa\ndespués del temblor:\n\npor costumbre,\npor las fotografías en la pared,\nporque alguien adentro\ntodavía pone la mesa.",
+      "excerpt": "Me sostengo como se sostiene una casa / después del temblor.",
+      "tags": ["cuerpo", "casa"], "accent": "granada", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-inventario", "slug": "inventario-de-la-noche", "title": "Inventario de la noche", "kind": "poema", "date": "2026-07-22", "catalog": "LL-E-2026-005",
+      "body": "Un espejo que no me reconoce.\nUna silla para nadie.\nUn vaso con agua de ayer.\n\nY yo,\nque cuento las cosas\npara no contarme.",
+      "excerpt": "Y yo, / que cuento las cosas / para no contarme.",
+      "tags": ["noche", "espejo"], "accent": "tinta", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-sal", "slug": "sal", "title": "Sal", "kind": "poema", "date": "2026-07-03", "catalog": "LL-E-2026-006",
+      "body": "Toda lágrima es un mar\nque no tuvo tiempo.\n\nLo que queda en la mejilla\nes la sal:\nel mapa de lo que fue agua.",
+      "excerpt": "Toda lágrima es un mar / que no tuvo tiempo.",
+      "tags": ["mar", "duelo"], "accent": "jade", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-despacio", "slug": "sobre-mirar-despacio", "title": "Sobre mirar despacio", "kind": "prosa", "date": "2026-09-05", "catalog": "LL-E-2026-007",
+      "body": "Hay fotografías que se toman y fotografías que se esperan. Las primeras pertenecen al ojo; las segundas, al cuerpo entero, que se queda quieto en una esquina de la casa hasta que la luz decide entrar.\n\nAprendí a fotografiar así: sin perseguir. Una cámara apoyada en la mesa de la cocina, el obturador abierto, y yo leyendo en voz baja mientras la tarde se iba. Lo que aparecía en el negativo no era la cocina sino el tiempo que yo había pasado en ella.\n\nCreo que la poesía funciona igual. No se escribe un poema: se le deja la puerta abierta. Y a veces, como la luz, entra. Y a veces entra y no deja nada, y también eso hay que revelarlo.",
+      "excerpt": "Hay fotografías que se toman y fotografías que se esperan.",
+      "tags": ["fotografía", "oficio"], "accent": "cobalto", "featured": true, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-carta", "slug": "carta-a-una-flor-que-no-conoci", "title": "Carta a una flor que no conocí", "kind": "prosa", "date": "2026-06-18", "catalog": "LL-E-2026-008",
+      "body": "Querida: me dijeron que crecías al costado del camino, amarilla y obstinada, y que en noviembre la gente te cortaba para guiar a sus muertos. Nunca te vi. En esta ciudad las flores vienen envueltas en celofán y no saben el camino a ninguna parte.\n\nTe escribo igual, porque una pintora que admiro te puso en el pelo como quien se pone una corona, y desde entonces sé que una flor puede ser una forma de decir «sigo acá».\n\nSi alguna vez llegás a mi mesa, no te voy a pedir que traigas a nadie. Me alcanza con que te quedes.",
+      "excerpt": "Una flor puede ser una forma de decir «sigo acá».",
+      "tags": ["flores", "carta"], "accent": "rosa", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-cuaderno", "slug": "cuaderno-de-taller-01", "title": "Cuaderno de taller, n.º 1", "kind": "cuaderno", "date": "2026-10-01", "catalog": "LL-E-2026-009",
+      "body": "Papel de algodón, 308 gramos. Los negros profundos no perdonan: cualquier huella queda. Pruebo tres perfiles de color para «Ofrenda» y ninguno respeta el amarillo del cempasúchil; el amarillo verdadero sólo existe en la flor.\n\nDecisión del día: no corregir el amarillo. Que la copia admita que es copia.\n\nPendiente: elegir el orden de la serie «Lo que dice la sal». Empezar por la mano o terminar con ella.",
+      "excerpt": "Que la copia admita que es copia.",
+      "tags": ["taller", "impresión"], "accent": "cempasuchil", "featured": false, "status": "published",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    },
+    {
+      "id": "w-borrador", "slug": "lo-que-no-se-dice", "title": "Lo que no se dice", "kind": "poema", "date": "2026-10-05", "catalog": "LL-E-2026-010",
+      "body": "(borrador)\n\nHay palabras que esperan\ncomo esperan los perros\nen la puerta de una casa vacía.",
+      "excerpt": "Hay palabras que esperan.",
+      "tags": ["borrador"], "accent": "lila", "featured": false, "status": "draft",
+      "createdAt": "2026-10-06T12:00:00.000Z", "updatedAt": "2026-10-06T12:00:00.000Z"
+    }
+  ]
+}

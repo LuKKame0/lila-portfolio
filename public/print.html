@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lámina — Lila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+  <style>
+    /* Lámina de pared: una hoja exacta en mm, compuesta como un impreso de edición. */
+    :root {
+      --paper: #FBF8F2; --ink: #161412; --ink-2: #4A443E; --ink-3: #8A8178; --rule: rgba(22, 20, 18, .22);
+      --cobalto: #1F4E9C; --rosa: #C8006E; --cempasuchil: #D98C1F; --jade: #2E7D5B; --granada: #9E1B32; --lila: #7D68A3; --tinta: #161412;
+      --accent: var(--cobalto);
+      --display: 'Bodoni Moda', Didot, 'Bodoni 72', serif;
+      --text: 'EB Garamond', Garamond, serif;
+      --ui: 'Jost', Futura, 'Century Gothic', sans-serif;
+      --w: 297mm; --h: 420mm; --m: 22mm;
+    }
+    [data-accent="cobalto"] { --accent: var(--cobalto); } [data-accent="rosa"] { --accent: var(--rosa); }
+    [data-accent="cempasuchil"] { --accent: var(--cempasuchil); } [data-accent="jade"] { --accent: var(--jade); }
+    [data-accent="granada"] { --accent: var(--granada); } [data-accent="lila"] { --accent: var(--lila); }
+    [data-accent="tinta"] { --accent: var(--tinta); }
+    .mono { --accent: var(--ink) !important; }
+    .mono .band span { background: var(--ink) !important; opacity: calc(.25 + var(--i) * .1); }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { background: #D9D3C9; color: var(--ink); font-family: var(--text); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    /* Barra de herramientas (sólo pantalla) */
+    .bar {
+      position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
+      padding: 12px 20px; background: #161412; color: #F2EDE4; font: 400 11px/1 var(--ui); letter-spacing: .18em; text-transform: uppercase;
+    }
+    .bar .mark { font: italic 500 22px/1 var(--display); letter-spacing: 0; text-transform: none; margin-right: auto; }
+    .bar fieldset { border: 0; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
+    .bar legend { float: left; margin-right: 8px; color: #9A9087; }
+    .bar label { cursor: pointer; }
+    .bar input { position: absolute; opacity: 0; }
+    .bar label span { display: inline-block; padding: 8px 10px; border: 1px solid #4A443E; }
+    .bar input:checked + span { background: #F2EDE4; color: #161412; border-color: #F2EDE4; }
+    .bar input:focus-visible + span { outline: 2px solid #B9A3E3; outline-offset: 2px; }
+    .bar button {
+      font: 500 11px/1 var(--ui); letter-spacing: .18em; text-transform: uppercase; cursor: pointer;
+      background: #F2EDE4; color: #161412; border: 0; padding: 11px 16px; display: inline-flex; gap: 10px; align-items: center;
+    }
+    .bar button:hover { background: var(--accent); color: #fff; }
+    .bar .hint { flex-basis: 100%; letter-spacing: .08em; text-transform: none; font-size: 12px; color: #9A9087; }
+
+    .desk { display: grid; place-items: start center; padding: 32px 16px 64px; overflow: hidden; }
+    .scaler { transform-origin: top center; }
+
+    /* La hoja */
+    .sheet {
+      width: var(--w); height: var(--h); background: var(--paper); position: relative; overflow: hidden;
+      padding: var(--m); display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+      box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 30px 70px -30px rgba(0,0,0,.45);
+    }
+    .head { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding-bottom: 4mm; border-bottom: .25mm solid var(--ink); }
+    .wordmark { font: italic 500 calc(var(--w) * .034)/1 var(--display); letter-spacing: .01em; }
+    .wordmark i { color: var(--accent); font-style: inherit; }
+    .head .meta { font: 400 calc(var(--w) * .0095)/1.5 var(--ui); letter-spacing: .26em; text-transform: uppercase; color: var(--ink-2); text-align: right; }
+
+    .body { display: grid; place-items: center; min-height: 0; padding: 6mm 0; }
+    .poem { width: fit-content; max-width: 100%; text-align: left; }
+    .poem .kind { font: 400 calc(var(--fs) * .42)/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--accent); text-align: center; margin: 0 0 .9em; }
+    .poem h1 { margin: 0 0 .5em; font: italic 400 calc(var(--fs) * 2.6)/.95 var(--display); letter-spacing: -.015em; text-align: center; }
+    .poem .epigraph { margin: 0 0 1.4em auto; max-width: 22em; text-align: right; font: italic 400 calc(var(--fs) * .78)/1.4 var(--text); color: var(--ink-2); }
+    .poem .epigraph cite { display: block; margin-top: .4em; font: normal 400 calc(var(--fs) * .38)/1 var(--ui); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+    .poem .orn { display: block; text-align: center; color: var(--accent); font: 400 calc(var(--fs) * .9)/1 var(--display); margin: 0 0 1.3em; }
+    .stanzas { font: 400 var(--fs)/1.5 var(--text); font-feature-settings: 'kern', 'liga', 'onum'; width: fit-content; margin: 0 auto; }
+    .stanzas p { margin: 0 0 1.15em; }
+    .stanzas p:last-child { margin-bottom: 0; }
+
+    .foot { display: grid; gap: 5mm; }
+    .band { display: grid; grid-template-columns: repeat(7, 1fr); height: 1.6mm; }
+    .band span { background: var(--c); }
+    .colophon { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10mm; align-items: end; font: 400 calc(var(--w) * .0092)/1.6 var(--ui); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); }
+    .colophon .title { font: italic 400 calc(var(--w) * .016)/1.2 var(--display); letter-spacing: 0; text-transform: none; color: var(--ink); display: block; margin-bottom: 1.5mm; }
+    .sign { display: grid; grid-template-columns: auto 1fr; gap: 3mm 4mm; align-items: end; }
+    .sign .line { border-bottom: .2mm solid var(--ink-3); height: 6mm; }
+
+    .error { font: italic 400 20px/1.4 var(--text); padding: 80px 20px; text-align: center; }
+
+    @media print {
+      body { background: none; }
+      .bar { display: none; }
+      .desk { padding: 0; display: block; }
+      .scaler { transform: none !important; height: auto !important; }
+      .sheet { box-shadow: none; page-break-after: avoid; break-after: avoid; }
+    }
+  </style>
+  <style id="page-size">@page { size: 297mm 420mm; margin: 0; }</style>
+</head>
+<body>
+  <div class="bar" role="toolbar" aria-label="Opciones de impresión">
+    <span class="mark">Lila</span>
+    <fieldset><legend>Formato</legend>
+      <label><input type="radio" name="size" value="A3" checked><span>A3</span></label>
+      <label><input type="radio" name="size" value="A4"><span>A4</span></label>
+      <label><input type="radio" name="size" value="Carta"><span>Carta</span></label>
+    </fieldset>
+    <fieldset><legend>Tinta</legend>
+      <label><input type="radio" name="ink" value="color" checked><span>Color</span></label>
+      <label><input type="radio" name="ink" value="mono"><span>Negro</span></label>
+    </fieldset>
+    <button type="button" id="print">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 6v8m0 0-3.5-3.5M12 14l3.5-3.5M5 17v2.5h14V17"/></svg>
+      Imprimir / Guardar PDF
+    </button>
+    <span class="hint">En el diálogo, elegí «Guardar como PDF» o tu impresora, con márgenes «Ninguno» y gráficos de fondo activados. Papel sugerido: algodón mate de 300 g o más.</span>
+  </div>
+  <div class="desk"><div class="scaler" id="scaler"></div></div>
+
+  <script type="module">
+    const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const SIZES = { A3: [297, 420], A4: [210, 297], Carta: [215.9, 279.4] };
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('slug');
+    const scaler = document.getElementById('scaler');
+
+    let token = '';
+    try { token = sessionStorage.getItem('lila-token') || ''; } catch {}
+    const get = (p) => fetch(`/api/${p}`, { headers: token ? { 'x-atelier-token': token } : {} }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))));
+
+    let w, profile;
+    try { [w, profile] = await Promise.all([get(`writings/${encodeURIComponent(slug)}`), get('profile')]); }
+    catch { scaler.innerHTML = '<p class="error">No se encontró el poema.</p>'; throw new Error('sin poema'); }
+
+    const name = profile.name || 'Lila';
+    const year = (w.date || '').slice(0, 4);
+    document.title = `${w.title} — lámina — ${name}`;
+    const lettered = name.length > 1 ? `${esc(name[0])}<i>${esc(name[1])}</i>${esc(name.slice(2))}` : esc(name);
+    const stanzas = w.body.trim().split(/\n\s*\n/).map((s) => `<p>${s.split('\n').map(esc).join('<br>')}</p>`).join('');
+    const KIND = { poema: 'Poema', prosa: 'Prosa', cuaderno: 'Cuaderno' };
+
+    scaler.innerHTML = `
+      <article class="sheet" id="sheet" data-accent="${esc(w.accent || 'cobalto')}">
+        <header class="head"><span class="wordmark">${lettered}</span><span class="meta">${esc(profile.tagline || '')}<br>${esc(w.catalog || '')}</span></header>
+        <div class="body"><div class="poem" id="poem">
+          <p class="kind">${esc(KIND[w.kind] || '')} · ${esc(year)}</p>
+          <h1>${esc(w.title)}</h1>
+          ${w.epigraph ? `<blockquote class="epigraph">${esc(w.epigraph)}<cite>${esc(w.epigraphAuthor || '')}</cite></blockquote>` : ''}
+          <span class="orn" aria-hidden="true">✶</span>
+          <div class="stanzas">${stanzas}</div>
+        </div></div>
+        <footer class="foot">
+          <div class="band" aria-hidden="true">${['cobalto', 'rosa', 'cempasuchil', 'jade', 'granada', 'lila', 'tinta'].map((c, i) => `<span style="--c:var(--${c});--i:${i}"></span>`).join('')}</div>
+          <div class="colophon">
+            <div><span class="title">${esc(name)}, «${esc(w.title)}», ${esc(year)}</span>${esc(w.catalog || '')} · Compuesto en Bodoni Moda y EB Garamond${profile.location ? ` · ${esc(profile.location)}` : ''}</div>
+            <div class="sign"><span>Ejemplar</span><span class="line"></span><span>Firma</span><span class="line"></span></div>
+          </div>
+        </footer>
+      </article>`;
+
+    const sheet = document.getElementById('sheet');
+    const poem = document.getElementById('poem');
+    const body = sheet.querySelector('.body');
+
+    // Ajuste óptico: el cuerpo de letra más grande que entra en la hoja (búsqueda binaria en mm).
+    function fit() {
+      let lo = 2.5, hi = parseFloat(getComputedStyle(sheet).getPropertyValue('--w')) * .036;
+      for (let i = 0; i < 18; i++) {
+        const mid = (lo + hi) / 2;
+        sheet.style.setProperty('--fs', `${mid}mm`);
+        const room = body.clientHeight - 2 * 6 * 3.78;
+        const fits = poem.scrollHeight <= room && poem.scrollWidth <= body.clientWidth;
+        fits ? (lo = mid) : (hi = mid);
+      }
+      sheet.style.setProperty('--fs', `${lo}mm`);
+      sheet.dataset.fs = lo.toFixed(2);
+    }
+
+    function scaleToScreen() {
+      const avail = Math.min(document.documentElement.clientWidth - 32, 900);
+      const k = Math.min(1, avail / sheet.offsetWidth);
+      scaler.style.transform = `scale(${k})`;
+      scaler.style.height = `${sheet.offsetHeight * k}px`;
+    }
+
+    function apply() {
+      const size = document.querySelector('[name=size]:checked').value;
+      const [mw, mh] = SIZES[size];
+      sheet.style.setProperty('--w', `${mw}mm`);
+      sheet.style.setProperty('--h', `${mh}mm`);
+      sheet.style.setProperty('--m', `${(mw * 0.075).toFixed(1)}mm`);
+      document.getElementById('page-size').textContent = `@page { size: ${mw}mm ${mh}mm; margin: 0; }`;
+      sheet.classList.toggle('mono', document.querySelector('[name=ink]:checked').value === 'mono');
+      fit();
+      scaleToScreen();
+    }
+
+    if (params.get('size') && SIZES[params.get('size')]) document.querySelector(`[name=size][value="${params.get('size')}"]`).checked = true;
+    document.querySelectorAll('.bar input').forEach((i) => i.addEventListener('change', apply));
+    document.getElementById('print').addEventListener('click', () => window.print());
+    addEventListener('resize', scaleToScreen);
+    await document.fonts.ready;
+    apply();
+    document.body.dataset.ready = '1';
+  </script>
+</body>
+</html>
