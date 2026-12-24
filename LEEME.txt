@@ -2,20 +2,25 @@ LILA · la carpeta de tu sitio
 =============================
 
 Esta carpeta es el «repositorio»: los planos completos de tu sitio.
-No hace falta abrirla para usar el sitio en internet. Sirve para:
+Vive en GitHub: https://github.com/LuKKame0/lila-portfolio
+(para bajarla: botón verde «Code» → «Download ZIP»; no hace falta cuenta).
 
-  1. Tenerlo como respaldo (copiala a tu Drive o a un pendrive).
+El sitio que hoy está en internet (lila-jade.vercel.app) es de prueba.
+Tu sitio definitivo se levanta con esta carpeta, en una cuenta a tu nombre.
+Sirve para:
+
+  1. Tenerlo como respaldo (guardá el .zip en tu Drive o en un pendrive).
   2. Abrir el sitio en tu computadora, sin internet:
        · Windows: doble clic en «Abrir Lila (Windows).bat»
        · Mac:     doble clic en «Abrir Lila (Mac).command»
      La primera vez te va a pedir instalar Node.js (gratis, se hace una sola vez).
      La llave del Atelier en tu computadora es PIZARNIK hasta que la cambies
      desde Atelier → Perfil → Llaves de acceso.
-  3. Pedirle a alguien que sepa de desarrollo web que lo modifique o lo mude
-     a tu propia cuenta: que empiece por README.md y MUDANZA.md.
+  3. Mudarlo a tu propia cuenta (GitHub + Vercel, gratis): con ayuda de alguien
+     que sepa de desarrollo web. Que empiece por MUDANZA.md y README.md.
 
 Todo está explicado con detalle y con imágenes en «Guía de tu sitio» (HTML o PDF),
-que viene junto con esta carpeta. Capítulos IX y X.
+en public/guia.html y en el correo que recibiste. Capítulos IX y X.
 
 Qué hay acá adentro:
   public/      lo que ves en pantalla (páginas, estilos, el Atelier, las bóvedas)
